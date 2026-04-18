@@ -1,0 +1,107 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.containe{
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #cf9aff ,#95c0ff);
+    padding: 10px;
+}   
+.todo-app{
+    width: 100%;
+    max-width: 540px;
+    background-color:#fff;
+    margin: 100px auto;
+    padding: 40px;
+    border-radius: 20px;
+
+}
+
+.todo-app h2{
+    color: #002765;
+    display: flex;
+    align-items: center;
+    margin-bottom:20px ;
+}
+
+.todo-app img{
+    width: 30px;
+    margin-left: 20px;
+}
+
+.addscetion{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left:30px;
+    border-radius: 10px;
+    padding-left: 20px;
+   
+}
+.addscetion .input-box{
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.263);
+    color: black;
+    font-weight: bold;
+}
+
+.addscetion button{
+    padding:8px 25px;
+    background-color: tomato;
+    border-radius: 30px;
+    font-weight: bold;
+}
+ul li{
+    list-style: none;
+    font-size: 17px;
+    user-select: none;
+    cursor: pointer;
+    padding: 12px 8px 12px 50px;
+    position: relative;
+}
+
+
+ul li::before{
+    content: ' ';
+    position: absolute;
+    height: 22px;
+    width: 22px;
+    border-radius: 50%;
+    background: url(unchecked.png);
+    background-size: cover;
+    background-position: center;
+    top: 14px;
+    left: 15px;
+} 
+ul li.checked{
+    color: #555555bb;
+    text-decoration: line-through;
+}
+ul li.checked::before{
+    background: url(checked.png);
+    background-size: cover;
+    background-position: center;
+}
+
+.close{
+    position: absolute;
+    right: 90px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 20px;
+    color: coral;
+    text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;
+    cursor: pointer;
+    font-weight: bolder;
+    border-radius: 50%;
+    
+    width: 20px;
+    height: 20px;
+    line-height: 15px;
+    text-align: center;
+}
+.close:hover{
+   outline: 1px solid rgba(255, 127, 80, 0.521);
+}
